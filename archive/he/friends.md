@@ -2,7 +2,7 @@
 layout: post
 category: joke
 title: "חברים"
-date: 2017-06-22
+date: 2017-09-15
 first_comment: "וגם לא סימטרי. ואפילו לא רפלקסיבי! :("
 ---
 
