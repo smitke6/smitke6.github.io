@@ -1,5 +1,7 @@
 ---
 layout: minimal
+title: Blog
+description: Amit Te'eni's blog, where he shares his thoughts on physics, math, and everyday life.
 ---
 [← Back to Main Page](/)
 
