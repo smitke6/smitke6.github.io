@@ -1,5 +1,10 @@
 title: Amit Te'eni
-description: Postdoctoral Researcher in Mathematics
+description: Theoretical physicist and mathematician working
+  on quantum information theory and mathematical physics.
+
+url: "https://smitke6.github.io"
+
 timezone: Asia/Jerusalem
+
 plugins:
   - jekyll-sitemap
