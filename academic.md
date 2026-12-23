@@ -1,5 +1,7 @@
 ---
 layout: minimal
+title: Academic Profile
+description: Academic profile of Amit Te'eni, theoretical physicist and mathematician working on quantum information and mathematical physics.
 ---
 [← Back to Main Page](/)
 
