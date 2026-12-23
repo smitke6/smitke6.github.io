@@ -13,10 +13,6 @@ description: Some poems, short stories, and other scribblings by Amit Te'eni.
   }
 </style>
 
-[← Back to Main Page](/)
-
----
-
 # Creative Writing
 
 Welcome to my personal page. Here you can find some of my poems, short stories, and other scribblings.
