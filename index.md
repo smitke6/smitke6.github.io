@@ -11,7 +11,7 @@ layout: minimal
   }
 </style>
 ## Amit Te'eni
-Welcome to my personal website.
+Welcome to my personal website. I am a theoretical physicist and mathematician working at the interface of quantum information theory, mathematical physics, and geometry. My research interests include quantum algorithms, quantum foundations, quantum thermodynamics, and geometric methods in quantum theory.
 
 ## Navigation
 * [Academic Profile](academic.md)
