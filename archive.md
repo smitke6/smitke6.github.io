@@ -13,10 +13,6 @@ description: Amit Te'eni's nerdy jokes and quirky musings inspired by physics, m
   }
 </style>
 
-[← Back to Main Page](/)
-
----
-
 # Jokes & Fun
 
 This is the collection of my social media posts, thoughts, and writings from over the years.
