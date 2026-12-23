@@ -1,5 +1,7 @@
 ---
 layout: minimal
+title: Nonlocal Dialect
+description: Amit Te'eni's nerdy jokes and quirky musings inspired by physics, math, computer science, and everything else.
 ---
 <style>
   body {
