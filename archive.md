@@ -1,6 +1,6 @@
 ---
 layout: minimal
-title: Nonlocal Dialect
+title: Jokes & Fun
 description: Amit Te'eni's nerdy jokes and quirky musings inspired by physics, math, computer science, and everything else.
 ---
 <style>
