@@ -1,5 +1,7 @@
 ---
 layout: minimal
+title: Creative Writing
+description: Some poems, short stories, and other scribblings by Amit Te'eni.
 ---
 <style>
   body {
